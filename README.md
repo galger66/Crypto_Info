@@ -1,48 +1,27 @@
-# Crypto Info – Beginner Guide to Coinbase & Cryptocurrency
+# My Crypto Information
 
-A simple, beginner-friendly static website explaining how to get started with Coinbase, crypto basics, security, and common terms.
+Static educational website for U.S. beginners learning how to open a Coinbase account, complete identity verification, link a checking account, and transfer cash. Includes neutral guidance on researching cryptocurrencies.
 
-**This is educational information only. It is not financial advice.** Cryptocurrency is highly volatile. You can lose money. Do your own research and only invest what you can afford to lose.
+**Not affiliated with Coinbase. Not financial, tax, or legal advice.**
 
-## Features
-- Welcoming, clear, mobile-friendly design
-- Plain language with definitions
-- Official Coinbase links
-- Easy-to-customize sections for your favorite coins and X accounts you follow
-- Prominent risk disclaimer
+Optional personal Share invite link is included (https://coinbase.com/join/2XLDE3T) with clear referral disclosure and a note that the link and any offers can expire or change.
 
 ## Files
+
 - `index.html` – Main page
 - `styles.css` – Styles
-- `README.md` – This file
 
-## How to Customize
-1. **My Favorites (coins)**  
-   Open `index.html` and find the section with id `favorites`.  
-   Replace the placeholder content with your own coins. Example structure is already in the HTML comments.
+## Local preview
 
-2. **People I Follow on X**  
-   Open `index.html` and find the section with id `follows`.  
-   Add links like:  
-   `<a href="https://x.com/yourhandle" target="_blank" rel="noopener">@yourhandle</a>`
+Open `index.html` in a browser.
 
-3. Update any other text as needed.
+## Deployment (GitHub Pages)
 
-## Publishing with GitHub Pages
-1. Go to the repository: https://github.com/galger66/Crypto_Info
-2. Click **Settings** → **Pages** (left sidebar).
-3. Under **Source**, select **Deploy from a branch**.
-4. Choose branch **main** and folder **/ (root)**.
-5. Click **Save**.
-6. Wait a minute or two. Your site will be live at:  
-   **https://galger66.github.io/Crypto_Info/**
+This repository is set up for GitHub Pages. To publish:
 
-(If you later rename the repo, the URL changes to match the new name.)
+1. Go to the repository Settings → Pages.
+2. Under Source, select **Deploy from a branch**.
+3. Choose the `main` branch and `/ (root)` folder.
+4. Save. The site will be available at `https://galger66.github.io/Crypto_Info/` after a short delay.
 
-## Local Preview
-Just open `index.html` in any browser. No server required.
-
-## Notes
-- Always link to official sources.
-- Update time-sensitive information periodically.
-- This site does not guarantee accuracy or suitability for any purpose.
+Information in the site was checked against official Coinbase Help Center pages on December 16, 2026. Always verify current details on Coinbase’s official resources. Referral program terms, rewards, and link availability are set by Coinbase and can expire or change at any time.
